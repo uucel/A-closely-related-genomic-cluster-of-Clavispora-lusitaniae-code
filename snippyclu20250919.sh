@@ -1,0 +1,46 @@
+#!/bin/bash
+#SBATCH -J snippyCLU_job
+#SBATCH -p normal
+#SBATCH -n 1
+#SBATCH --cpus-per-task 32
+#SBATCH --output=snippy2.out
+#SBATCH --error=snippy2.err
+
+
+##安装samtools重新安装了https://www.jianshu.com/p/57296f2c44c8
+#snippy -f /public/home/chenxinfei/pumch/pmi/new -e -n -s	-v -p 128 /public/home/chenxinfei/pumch/pmi/gff/*.gff
+#module load apps/augustus/3.4.0-gnu485    
+#augustus --species=cryptococcus /public/home/chenxinfei/pumch/fx/data/augustus/Naganishia.contigs.fasta > /public/home/chenxinfei/pumch/fx/data/augustus/Naganishia.gff
+
+
+
+#module load apps/bwa/0.7.17-gnu485
+conda activate snippy
+
+#snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E225 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/claendata/E225/E225_1.clean.fq --R2 /public/home/chenxinfei/pumch/clu/data/claendata/claendata/E225/E225_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E225_12XH001 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E225/E225_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E225/E225_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E227_13CY120 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E227/E227_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E227/E227_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E229_13J2043 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E229/E229_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E229/E229_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E230_13XH218 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E230/E230_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E230/E230_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E614_16CY152 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E614/E614_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E614/E614_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E615_16CY198 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E615/E615_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E615/E615_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E618_16J2089 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E618/E618_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E618/E618_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E619_16JZ001 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E619/E619_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E619/E619_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E620_16JZ003 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E620/E620_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E620/E620_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E621_16JZ004 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E621/E621_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E621/E621_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E622_16JZ005 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E622/E622_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E622/E622_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E623_16JZ017 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E623/E623_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E623/E623_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E624_16JZ021 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E624/E624_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E624/E624_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E625_16JZ022 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E625/E625_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E625/E625_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E626_16JZ023 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E626/E626_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E626/E626_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E627_16JZ025 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E627/E627_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E627/E627_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E628_16JZ029 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E628/E628_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E628/E628_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E629_16RT023 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E629/E629_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E629/E629_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E630_16RT024 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E630/E630_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E630/E630_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E631_16XH276 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E631/E631_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E631/E631_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E634_17J2173 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E634/E634_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E634/E634_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E635_17J2177 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E635/E635_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E635/E635_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E636_17XH510 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E636/E636_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E636/E636_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E637_17YD006 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E637/E637_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E637/E637_2.clean.fq
+snippy --cpus 32 --outdir /public/home/chenxinfei/pumch/clu/result/snippyP1/E638_17YD007 --ref /public/home/chenxinfei/pumch/clu/ref/P1ref/GCA_009498055.1_ASM949805v1_genomic.gbff --R1 /public/home/chenxinfei/pumch/clu/data/claendata/E638/E638_1.clean.fq  --R2 /public/home/chenxinfei/pumch/clu/data/claendata/E638/E638_2.clean.fq
+
